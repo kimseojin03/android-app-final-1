@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="80dp"
+    android:viewportWidth="56"
+    android:viewportHeight="80">
+
+    <!-- 바닥 그림자 -->
+    <path
+        android:fillColor="#33000000"
+        android:pathData="M28,76 m-12,0 a12,3 0 1,0 24,0 a12,3 0 1,0 -24,0 z" />
+
+    <!-- 기둥 -->
+    <path
+        android:fillColor="#9E9E9E"
+        android:strokeColor="#616161"
+        android:strokeWidth="1"
+        android:pathData="M24,42 L32,42 L32,72 L24,72 z" />
+
+    <!-- 후광 (반투명) -->
+    <path
+        android:fillColor="#33C62828"
+        android:pathData="M28,22 m-22,0 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0 z" />
+
+    <!-- 디스크 (메인 원판) -->
+    <path
+        android:fillColor="#C62828"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M28,22 m-16,0 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 z" />
+
+    <!-- 십자가 아이콘 (응급실) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,14 L32,14 L32,20 L38,20 L38,26 L32,26 L32,32 L24,32 L24,26 L18,26 L18,20 L24,20 z" />
+</vector>

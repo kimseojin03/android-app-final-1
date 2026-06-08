@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ═══ 배경 ═══ -->
+    <color name="bg_main">#F5F5F0</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_section">#EEEEE8</color>
+
+    <!-- ═══ 텍스트 ═══ -->
+    <color name="text_primary">#2D2D2D</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_muted">#9CA3AF</color>
+    <color name="text_inverse">#FFFFFF</color>
+
+    <!-- ═══ 브랜드 (채도 낮춘 차분한 톤) ═══ -->
+    <color name="brand_red">#D4605A</color>
+    <color name="brand_red_soft">#F5E0DE</color>
+    <color name="brand_blue">#5B8DB8</color>
+    <color name="brand_blue_soft">#DCE8F2</color>
+    <color name="brand_green">#5A9E82</color>
+    <color name="brand_green_soft">#D8EDE3</color>
+    <color name="brand_amber">#C4973B</color>
+    <color name="brand_amber_soft">#F2EACC</color>
+    <color name="brand_purple">#8878B5</color>
+
+    <!-- ═══ 보더 ═══ -->
+    <color name="border_light">#E0DDD5</color>
+    <color name="border_strong">#C5C1B8</color>
+
+    <!-- ═══ 카테고리 (muted 톤) ═══ -->
+    <color name="cat_emergency">#D4605A</color>
+    <color name="cat_emergency_dark">#A34842</color>
+    <color name="cat_police">#5B8DB8</color>
+    <color name="cat_police_dark">#3D6F96</color>
+    <color name="cat_shelter">#5A9E82</color>
+    <color name="cat_shelter_dark">#3D7A60</color>
+    <color name="cat_fire">#C4973B</color>
+    <color name="cat_fire_dark">#9A762E</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

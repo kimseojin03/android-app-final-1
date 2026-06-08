@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+
+    <!-- 외부 원 (회색 테두리) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#9E9E9E"
+        android:strokeWidth="1.5"
+        android:pathData="M28,28 m-24,0 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0 z" />
+
+    <!-- N (북쪽 표시) -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M28,8 L32,20 L28,18 L24,20 z" />
+
+    <!-- S (남쪽) -->
+    <path
+        android:fillColor="#616161"
+        android:pathData="M28,48 L32,36 L28,38 L24,36 z" />
+
+    <!-- 중앙 점 -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M28,28 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0 z" />
+</vector>

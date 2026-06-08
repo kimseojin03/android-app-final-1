@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="80dp"
+    android:viewportWidth="56"
+    android:viewportHeight="80">
+
+    <path
+        android:fillColor="#33000000"
+        android:pathData="M28,76 m-12,0 a12,3 0 1,0 24,0 a12,3 0 1,0 -24,0 z" />
+
+    <path
+        android:fillColor="#9E9E9E"
+        android:strokeColor="#616161"
+        android:strokeWidth="1"
+        android:pathData="M24,42 L32,42 L32,72 L24,72 z" />
+
+    <path
+        android:fillColor="#33EF6C00"
+        android:pathData="M28,22 m-22,0 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0 z" />
+
+    <path
+        android:fillColor="#EF6C00"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M28,22 m-16,0 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 z" />
+
+    <!-- 불꽃 아이콘 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,12 C30,16 34,18 34,22 C34,26 31,29 28,29 C25,29 22,26 22,22 C22,20 23,19 24,17 C25,19 26,19 28,12 z" />
+</vector>
